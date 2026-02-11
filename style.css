@@ -1,0 +1,86 @@
+body {
+    font-family: 'Noto Serif Tamil', serif;
+    background: linear-gradient(160deg, #fdf6e3, #f5e6d0);
+    color: #2b2b2b;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    width: 85%;
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+.header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.header h1 {
+    font-size: 36px;
+    color: #5b2c6f;
+    text-decoration: underline;
+    text-decoration-color: #d6b656;
+}
+
+.author {
+    font-size: 18px;
+    margin-top: 10px;
+}
+
+.date {
+    font-size: 16px;
+    color: #5e503f;
+    margin-top: 5px;
+}
+
+.section {
+    margin-bottom: 50px;
+}
+
+.section h2 {
+    color: #7d3c98;
+    font-size: 26px;
+    margin-bottom: 20px;
+    text-decoration: underline;
+    text-decoration-color: #d6b656;
+}
+
+.section h3 {
+    font-size: 18px;
+    margin-top: 20px;
+    font-weight: bold;
+}
+
+p {
+    font-size: 18px;
+    line-height: 1.8;
+    margin-bottom: 15px;
+    text-indent: 2ch;
+}
+
+.bullet-box {
+    background-color: #f9f4ec;
+    border: 2px solid #d6c4a8;
+    border-radius: 10px;
+    padding: 15px;
+    margin: 20px 0;
+}
+
+.bullet-box ul {
+    padding-left: 20px;
+}
+
+.bullet-box li {
+    margin-bottom: 10px;
+    font-size: 18px;
+}
+
+.amen {
+    text-align: center;
+    font-size: 22px;
+    margin-top: 30px;
+    font-weight: bold;
+}
